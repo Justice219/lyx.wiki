@@ -58,7 +58,7 @@ Next, a few things have been created for us by ``lyx`` to use.
 * A hook for other addons that want to use ours, to ensure our existence (this will be explained later)  
 
 This is where basic Garry's Mod Development knowledge comes into play, but i'll provide some example to assist.  
-Within our ''garrysmod/addons/new_addon/lua/new_addon/`` folder, lets create a file titled sv_new_addon_main.lua 
+Within our ``garrysmod/addons/new_addon/lua/new_addon/`` folder, lets create a file titled ``sv_new_addon_main.lua`` 
 
 Now, why did we name the file this way? Well, ``lyx`` reads the first two characters of our files to see what type of file they are!  
 sv, cl, and sh, are all read by ``lyx`` and included in their respective fields.  
@@ -67,7 +67,7 @@ A file named the same, but ``cl_new_addon_main.lua`` instead, would be included 
 On top of this, we created those three folders earlier, ``sv, sh, cl`` to contain these files in an organized way.
 We also referenced them in the addon loader file so we know which folders to load first. In case you have errors with files not loading before others, you are able to tell ``lyx`` which folders to load first.
 
-Inside this file, include
+Inside this new file, ``sv_new_addon_main.lua``, include
 ```lua
 new_addon = new_addon -- reference the global table created by lyx in the loader file.
 lyx = lyx -- reference the lyx library!
