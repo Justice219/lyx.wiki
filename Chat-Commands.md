@@ -20,7 +20,7 @@ All chat commands by default support arguments.
     }, false) 
 ```
 This example creates a simple ``test`` command that prints the players nickname in chat.  
-All chat commands are required to be serversided or they wont work. The library is currently only server supported.
+All chat commands are required to be serversided or they wont work.
 
 ``function lyx:ChatRunCommand(name, ply, args)``
 | Parameter | Type | Description |
