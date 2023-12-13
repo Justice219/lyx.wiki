@@ -30,6 +30,8 @@ lyx:NPCSpawn("npc_monk", {
 })
 ```
 
+***
+
 ``function lyx:NPCKill(npc)``
 | Parameter | Type | Description |
 |--|--| -- |
