@@ -16,6 +16,10 @@ Sure, it's not a real "object" per say, but it's very similar, and helps with sp
 This function genuinely shouldn't be used. Just use the actual hook.Call in game.  
 This is just to complete full circle functionality of the library.
 
+
+***
+
+
 `` function lyx:HookStart(name, func)``
 | Parameter | Type | Description |
 |--|--| -- |
@@ -34,6 +38,10 @@ local test = lyx:HookStart("lyx_test", function(...)  -- Let's actually start th
     print(args[1])                                    -- Takes all arguments, you need to know what index to use.
 end)       
 ```
+
+***
+
+
 ``function lyx:HookRemove(name, id)``
 | Parameter | Type | Description |
 |--|--| -- |
